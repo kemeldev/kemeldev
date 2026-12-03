@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://drive.google.com/file/d/1slLfwVeyaVXdORhVQqLPteSbZu6emFqS/view?usp=drive_link" alt="Infrastructure · Cloud · DevOps" width="100%">
+  <img src="linkedin-cover.png" alt="Infrastructure · Cloud · DevOps" width="100%">
 </p>
 
 # Hey there, I'm Kevin 👋
