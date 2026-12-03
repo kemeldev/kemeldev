@@ -1,28 +1,35 @@
-![Software Engineer](https://media.licdn.com/dms/image/D4E16AQGPMR_4rXd8hA/profile-displaybackgroundimage-shrink_350_1400/0/1718983738548?e=1724284800&v=beta&t=9kZWPaCLVA8CCLeu9eDFhE5vZp7U8kYoOyD4Q_AnI5I)
+<p align="center">
+  <img src="https://drive.google.com/file/d/1slLfwVeyaVXdORhVQqLPteSbZu6emFqS/view?usp=drive_link" alt="Infrastructure · Cloud · DevOps" width="100%">
+</p>
 
-# Let's build something extraordinary together! 🚀
+# Hey there, I'm Kevin 👋
 
-## About Me
+### DevOps & Cloud Infrastructure Engineer · Linux · Kubernetes · AWS · Terraform
 
-I am a former civil engineer who discovered a love for the constantly evolving world of technology and the exhilarating process of thriving through new challenges within it.
-Currently, I am a software engineer specialized on full-stack web development due to the impact and experience it can create for the user.
-Fluent in English, Spanish and French, I also have a good command of German, that allows me to communicate well with teams and clients
+I build and deliver solutions inside complex customer environments, from virtualization and backup to Linux, storage and cloud infrastructure. My journey started in civil engineering, leading construction projects, but once I found this world I never looked back. Today I work hands-on with production systems, and I use this space to build labs that turn what I learn into working code.
 
-## 🌱 Always Learning
+## 🛠️ What I work with
 
-I firmly believe in the power of continuous learning throughout one's professional career. It allows individuals to adapt to change and evolve into better professionals and individuals. Currently delving into the realms of back-end technologies, and with an eye on the future, I'm eager to explore mobile development. Additionally, I am keen to expand my knowledge into various domains, continuously seeking new challenges and opportunities for growth.
+- **Linux & virtualization:** Linux, VMware vSphere, Hyper-V, Nutanix AHV, Proxmox
+- **Containers & orchestration:** Docker, Docker Compose, Kubernetes, Helm
+- **Cloud & infrastructure as code:** AWS, Terraform
+- **CI/CD & automation:** GitHub Actions, Bash, PowerShell, Python
+- **Data protection:** Veeam Backup & Replication 
+- **Databases:** PostgreSQL, Microsoft SQL Server
+- **AI:** Chats and AI agents for automation and problem solving
 
-## 🚀 Expertise 
+## 🌱 Always learning
 
-- 2 Professional Engineering Careers
-- +1.5 years dedicated to web develoment
-- Team work expertise, handling and working with lots of people
-- Client-focused mindset.
+If there's something to learn, I'll dive in, adapt, and keep improving. I believe experience matters, but mindset matters even more. After all, technology is about people as much as it is about systems.
 
-## 🌐 Connect with Me
-LinkedIn: ..
-Email: kemel.developer@gmail.com
+## 🌍 Languages
 
-> “Live as if you were to die tomorrow.
-> Learn as if you were to live forever.”
-> ...Mahatma Gandhi...
+English · Spanish · French (intermediate) · German (intermediate)
+
+## 🤝 Connect with me
+
+- LinkedIn: [linkedin.com/in/kemeldev](https://www.linkedin.com/in/kemeldev)
+- Email: kemel.developer@gmail.com
+
+> "Live as if you were to die tomorrow. Learn as if you were to live forever."
+> — Mahatma Gandhi
